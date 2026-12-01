@@ -1,28 +1,28 @@
 class Zoorikctl < Formula
   desc "Connect a Kubernetes cluster to Zoorik"
   homepage "https://zoorik.com"
-  version "v0.6.1"
+  version "v0.7.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/getzoorik/zoorikctl/releases/download/v0.6.1/zoorikctl_v0.6.1_darwin_arm64.tar.gz"
-      sha256 "e06e7756dd7dc415b28c0a0454262dc768df496fcd50040b97f07dacca6442a6"
+      url "https://github.com/getzoorik/zoorikctl/releases/download/v0.7.0/zoorikctl_v0.7.0_darwin_arm64.tar.gz"
+      sha256 "1621fd957973f1159ee8107a6d6f26df56813aa6f741683d8fd4a53e18d3212f"
     end
     on_intel do
-      url "https://github.com/getzoorik/zoorikctl/releases/download/v0.6.1/zoorikctl_v0.6.1_darwin_amd64.tar.gz"
-      sha256 "5d890530a9d9fd34be62b708e7a39e432894e1badbcec034349e881b0ef011ef"
+      url "https://github.com/getzoorik/zoorikctl/releases/download/v0.7.0/zoorikctl_v0.7.0_darwin_amd64.tar.gz"
+      sha256 "b07afad9358d51770b6265958bc1def073b858d636641676ee2083192b1d3179"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/getzoorik/zoorikctl/releases/download/v0.6.1/zoorikctl_v0.6.1_linux_arm64.tar.gz"
-      sha256 "80bedc7ed39076ae6888e4eb47e0dc04b34e5aaccba5fda8315b41a4c0b62ad7"
+      url "https://github.com/getzoorik/zoorikctl/releases/download/v0.7.0/zoorikctl_v0.7.0_linux_arm64.tar.gz"
+      sha256 "1f519ddb451799c140615412cb8ebc5e9644b5c96a00b41e2be63d7e49827d9d"
     end
     on_intel do
-      url "https://github.com/getzoorik/zoorikctl/releases/download/v0.6.1/zoorikctl_v0.6.1_linux_amd64.tar.gz"
-      sha256 "e546541b3611f82b41d5c0d959cb6b8c2b25158ffcef24aa95f7a0c7aa2b33bf"
+      url "https://github.com/getzoorik/zoorikctl/releases/download/v0.7.0/zoorikctl_v0.7.0_linux_amd64.tar.gz"
+      sha256 "14edb7f82f01bf13cec42f6c7ec586510f9089c8f6fa1cd7c6287952336ed039"
     end
   end
 
